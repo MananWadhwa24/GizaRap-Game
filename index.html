@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hacker Escape Room</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1 class="type">ACCESSING SECURE SYSTEM...</h1>
+  <p class="timer">⏱ Time Left: <span id="time">300</span>s</p>
+
+  <!-- LEVEL 1 -->
+  <div class="level" id="level1">
+    <h2>🔐 LEVEL 1: PIN BRUTE FORCE</h2>
+    <p>Crack the 4-digit PIN (1000–1009)</p>
+    <input type="number" id="pinInput" placeholder="Enter PIN">
+    <button onclick="checkPin()">EXECUTE</button>
+    <p id="pinMsg"></p>
+  </div>
+
+  <!-- LEVEL 2 -->
+  <div class="level hidden" id="level2">
+    <h2>🧠 LEVEL 2: FIREWALL LOGIC</h2>
+    <p id="logicQuestion"></p>
+    <input type="number" id="logicInput" placeholder="0 or 1">
+    <button onclick="checkLogic()">BYPASS</button>
+    <p id="logicMsg"></p>
+  </div>
+
+  <!-- LEVEL 3 -->
+  <div class="level hidden" id="level3">
+    <h2>🔑 LEVEL 3: PASSWORD RIDDLE</h2>
+    <p>
+      I speak without a mouth and hear without ears.<br>
+      I have no body, but I come alive with wind.
+    </p>
+    <input type="text" id="riddleInput" placeholder="Enter password">
+    <button onclick="checkRiddle()">UNLOCK</button>
+    <p id="riddleMsg"></p>
+  </div>
+
+  <!-- WIN -->
+  <div class="level hidden" id="win">
+    <h2>🎉 SYSTEM BREACHED</h2>
+    <p>ACCESS GRANTED. YOU ESCAPED.</p>
+    <button onclick="location.reload()">RESTART</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

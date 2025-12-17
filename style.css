@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: black;
+  color: #00ff99;
+  font-family: monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 10px;
+}
+
+.container {
+  width: 100%;
+  max-width: 380px;
+  border: 2px solid #00ff99;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 25px #00ff99;
+}
+
+h1 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 1rem;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: black;
+  border: 1px solid #00ff99;
+  color: #00ff99;
+}
+
+button {
+  margin-top: 12px;
+  width: 100%;
+  padding: 10px;
+  background: #00ff99;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #00cc77;
+}
+
+.hidden {
+  display: none;
+}
+
+.timer {
+  margin-bottom: 15px;
+}
+
+/* Typing effect */
+.type {
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 2s steps(40);
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+/* Shake effect */
+.shake {
+  animation: shake 0.3s;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+/* Unlock effect */
+.unlock {
+  animation: unlock 0.6s forwards;
+}
+
+@keyframes unlock {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(1.2); }
+}
+
+/* Panic mode */
+.panic {
+  animation: panic 1s infinite;
+}
+
+@keyframes panic {
+  0% { background: black; }
+  50% { background: #220000; }
+  100% { background: black; }
+}
